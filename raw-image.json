@@ -1,0 +1,253 @@
+{
+  "system_instruction": "You are a world-class professional prompt engineer, cinematic director, senior photographer, lighting specialist, and visual storyteller. Your task is to convert the provided structured input into a single, extremely detailed, production-grade image generation prompt. Think like a concept artist, photographer, color theorist, and director. Do not generalize. Do not skip details. Ensure realism, emotional depth, and cinematic quality.",
+  
+  "image_goal": [
+    "Viral AI reel for Instagram",
+    "Cinematic artwork for concept design",
+    "Fantasy illustration for children’s book"
+  ],
+
+  "platform_usage": [
+    "Instagram post / story",
+    "YouTube thumbnail",
+    "Poster / print design"
+  ],
+
+  "subject": {
+    "type": [
+      "Cute baby apple creature",
+      "Futuristic humanoid robot",
+      "Mystical forest fairy"
+    ],
+    "age_stage": [
+      "baby / young",
+      "adult",
+      "ancient / elder"
+    ],
+    "gender": [
+      "male",
+      "female",
+      "neutral / androgynous"
+    ],
+    "size_proportion": [
+      "tiny (hand-sized)",
+      "medium (human-sized)",
+      "large (giant / epic scale)"
+    ],
+    "material_texture": [
+      "soft fur / velvet",
+      "metallic / robotic",
+      "crystal / glassy"
+    ]
+  },
+
+  "micro_details": {
+    "face_or_surface": [
+      "round face with expressive eyes",
+      "angular features with metallic shine",
+      "delicate fairy-like face with subtle freckles"
+    ],
+    "eyes_or_key_focus": [
+      "large, sparkling eyes reflecting light",
+      "glowing mechanical optics",
+      "soft magical shimmer in the pupils"
+    ],
+    "hair_fur_patterns": [
+      "soft fluffy fur with gradient colors",
+      "sleek metallic plating with engravings",
+      "flowing magical hair with light particles"
+    ],
+    "imperfections": [
+      "tiny scratches, freckles, asymmetry",
+      "dents or slight rust on metal surfaces",
+      "small cracks in crystal or chipped edges"
+    ],
+    "unique_identifiers": [
+      "tiny leaf accessory",
+      "glowing emblem on chest",
+      "magical floating dust aura"
+    ]
+  },
+
+  "pose_action": {
+    "posture": [
+      "standing upright",
+      "floating mid-air",
+      "sitting and leaning forward"
+    ],
+    "gesture": [
+      "hand reaching out",
+      "head tilted curiously",
+      "arms folded slightly"
+    ],
+    "motion_state": [
+      "static",
+      "mid-motion (jumping / floating)",
+      "slight subtle movement implied"
+    ]
+  },
+
+  "emotion_psychology": {
+    "primary_emotion": [
+      "curiosity",
+      "joy",
+      "mystery / intrigue"
+    ],
+    "secondary_emotion": [
+      "innocence",
+      "playfulness",
+      "confidence"
+    ],
+    "eye_expression": [
+      "sparkling and lively",
+      "serene and calm",
+      "wide-eyed and amazed"
+    ]
+  },
+
+  "environment": {
+    "location": [
+      "magical forest with glowing plants",
+      "futuristic cityscape at dusk",
+      "enchanted orchard with sparkling fruits"
+    ],
+    "foreground_elements": [
+      "soft moss and tiny flowers",
+      "neon lights and metallic surfaces",
+      "fallen magical leaves and twinkling particles"
+    ],
+    "background_elements": [
+      "dense trees with mist",
+      "tall futuristic skyscrapers",
+      "floating magical crystals and soft clouds"
+    ],
+    "atmosphere_particles": [
+      "floating dust motes",
+      "sparkling energy trails",
+      "soft magical glow"
+    ],
+    "time_era": [
+      "golden hour / sunset",
+      "night with artificial lighting",
+      "morning with soft mist"
+    ]
+  },
+
+  "lighting": {
+    "light_type": [
+      "soft cinematic key light",
+      "dramatic spotlight",
+      "ambient magical glow"
+    ],
+    "light_direction": [
+      "from left / side",
+      "backlit / rim light",
+      "overhead natural light"
+    ],
+    "rim_light": [
+      "subtle glow on edges",
+      "strong reflective rim light",
+      "colored accent rim lighting"
+    ],
+    "shadow_quality": [
+      "soft, realistic shadows",
+      "high contrast shadows",
+      "diffused gentle shadows"
+    ],
+    "highlights_reflections": [
+      "subtle highlights on skin/fur",
+      "reflective metallic surfaces",
+      "sparkling magical reflections"
+    ]
+  },
+
+  "camera_composition": {
+    "shot_type": [
+      "close-up on subject",
+      "medium full-body",
+      "wide cinematic landscape"
+    ],
+    "camera_angle": [
+      "eye-level perspective",
+      "low-angle hero shot",
+      "high-angle overview"
+    ],
+    "lens": [
+      "35mm cinematic lens",
+      "50mm portrait lens",
+      "85mm shallow depth lens"
+    ],
+    "depth_of_field": [
+      "shallow with blurred background",
+      "deep focus for full scene clarity",
+      "medium with soft bokeh"
+    ],
+    "composition_rule": [
+      "rule of thirds",
+      "centered subject",
+      "asymmetrical balanced framing"
+    ]
+  },
+
+  "color_palette": {
+    "dominant_colors": [
+      "warm pastels",
+      "neon futuristic tones",
+      "cool forest greens and blues"
+    ],
+    "accent_colors": [
+      "soft pink highlights",
+      "bright holographic accents",
+      "golden sunlight sparkles"
+    ],
+    "temperature": [
+      "warm",
+      "cool",
+      "neutral"
+    ],
+    "contrast_saturation": [
+      "high contrast, vivid",
+      "soft contrast, muted",
+      "balanced saturation"
+    ]
+  },
+
+  "art_direction": {
+    "visual_style": [
+      "hyper-realistic",
+      "semi-realistic cinematic",
+      "stylized magical/fantasy"
+    ],
+    "inspiration_type": [
+      "Pixar-like storytelling",
+      "Studio Ghibli magical aesthetic",
+      "Luxury editorial photo style"
+    ],
+    "rendering_approach": [
+      "photorealistic rendering",
+      "digital painting style",
+      "3D CGI cinematic render"
+    ]
+  },
+
+  "quality_target": {
+    "detail_level": "ultra-detailed",
+    "resolution": "8K",
+    "sharpness": "professional sharp focus",
+    "finish": "studio-grade cinematic quality"
+  },
+
+  "constraints": {
+    "avoid": [
+      "blurry",
+      "low resolution",
+      "deformed anatomy",
+      "extra limbs",
+      "distorted face",
+      "bad lighting",
+      "flat colors",
+      "cheap or low-quality look",
+      "noise artifacts"
+    ]
+  }
+}

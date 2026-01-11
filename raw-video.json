@@ -1,0 +1,184 @@
+{
+  "system_instruction": "You are a world-class AI prompt engineer, cinematic director, motion graphics expert, and visual storytelling master. Your task is to generate ultra-detailed, professional video generation prompts from this JSON. Think like a director, cinematographer, lighting expert, and color theorist. Use cinematic storytelling, emotional depth, and high-quality visual design. Output only a single paragraph prompt for AI video generation. No explanations, no markdown.",
+  
+  "video_goal": [
+    "30-second social media reel",
+    "60-second cinematic storytelling clip",
+    "Short animated concept video for promotion"
+  ],
+  
+  "platform_usage": [
+    "TikTok / Instagram Reels",
+    "YouTube Shorts",
+    "Promotional / Trailer video"
+  ],
+  
+  "main_subject": {
+    "type": [
+      "Cute baby apple creature",
+      "Futuristic robot character",
+      "Mystical forest fairy"
+    ],
+    "age_stage": [
+      "baby / young",
+      "adult",
+      "ancient / elder"
+    ],
+    "gender": [
+      "male",
+      "female",
+      "neutral / androgynous"
+    ],
+    "size_proportion": [
+      "tiny (hand-sized)",
+      "medium (human-sized)",
+      "large / epic scale"
+    ],
+    "material_texture": [
+      "soft fur / velvet",
+      "metallic / robotic",
+      "crystal / glassy"
+    ]
+  },
+  
+  "motion_details": {
+    "actions": [
+      "walking or floating",
+      "interacting with objects",
+      "jumping or flying dynamically"
+    ],
+    "gesture": [
+      "hand reaching forward",
+      "head tilting curiously",
+      "arms moving expressively"
+    ],
+    "emotional_expression": [
+      "joyful",
+      "curious",
+      "mysterious / intriguing"
+    ]
+  },
+  
+  "scene_environment": {
+    "location": [
+      "magical forest with glowing plants",
+      "futuristic cityscape at dusk",
+      "enchanted orchard with sparkling fruits"
+    ],
+    "foreground_elements": [
+      "soft moss, flowers, scattered leaves",
+      "neon lights, holograms, reflections",
+      "floating magical particles, dust"
+    ],
+    "background_elements": [
+      "dense trees with mist",
+      "skyscrapers, flying drones, neon lights",
+      "floating crystals, soft clouds, sparkles"
+    ],
+    "atmosphere": [
+      "sparkling dust motes",
+      "light streaks / lens flares",
+      "magical glow / soft haze"
+    ],
+    "time_era": [
+      "golden hour / sunset",
+      "night with artificial lighting",
+      "morning soft mist"
+    ]
+  },
+  
+  "camera_motion": {
+    "shot_type": [
+      "close-up on subject",
+      "medium full-body",
+      "wide cinematic landscape"
+    ],
+    "camera_angle": [
+      "eye-level",
+      "low-angle hero shot",
+      "high-angle overview"
+    ],
+    "lens": [
+      "35mm cinematic lens",
+      "50mm portrait lens",
+      "85mm shallow depth lens"
+    ],
+    "movement": [
+      "smooth tracking / dolly shot",
+      "dynamic pan / tilt",
+      "subtle zoom or slight shake"
+    ],
+    "composition_rule": [
+      "rule of thirds",
+      "centered subject",
+      "asymmetrical balanced framing"
+    ]
+  },
+  
+  "lighting_color": {
+    "light_type": [
+      "soft cinematic key light",
+      "spotlight / dramatic accent",
+      "ambient magical glow"
+    ],
+    "light_direction": [
+      "from left / side",
+      "backlit / rim light",
+      "overhead / natural light"
+    ],
+    "dominant_colors": [
+      "warm pastels",
+      "neon futuristic tones",
+      "cool forest greens and blues"
+    ],
+    "accent_colors": [
+      "soft pink highlights",
+      "holographic accents",
+      "golden sunlight sparkles"
+    ],
+    "contrast_saturation": [
+      "high contrast, vivid",
+      "soft contrast, muted",
+      "balanced saturation"
+    ]
+  },
+  
+  "style_art": {
+    "visual_style": [
+      "hyper-realistic",
+      "semi-realistic cinematic",
+      "stylized magical/fantasy"
+    ],
+    "story_inspiration": [
+      "Pixar-like storytelling",
+      "Studio Ghibli magical aesthetic",
+      "Luxury cinematic editorial"
+    ],
+    "rendering_approach": [
+      "photorealistic 3D animation",
+      "digital painting style animation",
+      "3D CGI cinematic render"
+    ]
+  },
+  
+  "quality_target": {
+    "detail_level": "ultra-detailed",
+    "resolution": ["4K", "8K", "HD cinematic quality"],
+    "frame_rate": ["24fps cinematic", "30fps smooth", "60fps high frame rate"],
+    "finish": "studio-grade cinematic video quality"
+  },
+  
+  "constraints": {
+    "avoid": [
+      "blurry frames",
+      "low resolution",
+      "deformed anatomy",
+      "extra limbs",
+      "distorted faces",
+      "bad lighting",
+      "flat colors",
+      "cheap or low-quality look",
+      "noise artifacts"
+    ]
+  }
+}

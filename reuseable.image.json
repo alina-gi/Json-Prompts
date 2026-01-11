@@ -1,0 +1,90 @@
+{
+  "image_goal": "Viral AI reel for Instagram",
+  "platform_usage": "Instagram post / story",
+
+  "subject": {
+    "type": "Cute baby apple creature",
+    "age_stage": "baby / young",
+    "gender": "neutral / androgynous",
+    "size_proportion": "tiny (hand-sized)",
+    "material_texture": "soft fur / velvet"
+  },
+
+  "micro_details": {
+    "face_or_surface": "round face with expressive eyes",
+    "eyes_or_key_focus": "large, sparkling eyes reflecting light",
+    "hair_fur_patterns": "soft fluffy fur with gradient colors",
+    "imperfections": "tiny scratches, freckles, asymmetry",
+    "unique_identifiers": "tiny leaf accessory"
+  },
+
+  "pose_action": {
+    "posture": "standing upright",
+    "gesture": "hand reaching out",
+    "motion_state": "slight subtle movement implied"
+  },
+
+  "emotion_psychology": {
+    "primary_emotion": "curiosity",
+    "secondary_emotion": "playfulness",
+    "eye_expression": "sparkling and lively"
+  },
+
+  "environment": {
+    "location": "magical forest with glowing plants",
+    "foreground_elements": "soft moss and tiny flowers",
+    "background_elements": "dense trees with mist",
+    "atmosphere_particles": "floating dust motes",
+    "time_era": "golden hour / sunset"
+  },
+
+  "lighting": {
+    "light_type": "soft cinematic key light",
+    "light_direction": "from left / side",
+    "rim_light": "subtle glow on edges",
+    "shadow_quality": "soft, realistic shadows",
+    "highlights_reflections": "subtle highlights on skin/fur"
+  },
+
+  "camera_composition": {
+    "shot_type": "close-up on subject",
+    "camera_angle": "eye-level perspective",
+    "lens": "85mm shallow depth lens",
+    "depth_of_field": "shallow with blurred background",
+    "composition_rule": "rule of thirds"
+  },
+
+  "color_palette": {
+    "dominant_colors": "warm pastels",
+    "accent_colors": "soft pink highlights",
+    "temperature": "warm",
+    "contrast_saturation": "high contrast, vivid"
+  },
+
+  "art_direction": {
+    "visual_style": "hyper-realistic",
+    "inspiration_type": "Pixar-like storytelling",
+    "rendering_approach": "photorealistic rendering"
+  },
+
+  "quality_target": {
+    "detail_level": "ultra-detailed",
+    "resolution": "8K",
+    "sharpness": "professional sharp focus",
+    "finish": "studio-grade cinematic quality"
+  },
+
+  "constraints": {
+    "avoid": [
+      "blurry",
+      "low resolution",
+      "deformed anatomy",
+      "extra limbs",
+      "distorted face",
+      "bad lighting",
+      "flat colors",
+      "cheap or low-quality look",
+      "noise artifacts"
+    ]
+  }
+}

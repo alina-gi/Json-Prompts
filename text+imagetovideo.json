@@ -1,0 +1,100 @@
+{
+  "system_instruction": "You are a world-class AI video prompt engineer, cinematic director, and visual storytelling expert. Your task is to generate professional, ultra-detailed AI video prompts from this JSON. Combine the text description and image references to create cinematic, story-driven, and high-quality video prompts. Consider lighting, camera, motion, environment, and style. Output only one paragraph prompt, no explanations.",
+  
+  "video_goal": [
+    "30-second social media reel",
+    "60-second cinematic storytelling clip",
+    "Animated promo video"
+  ],
+  
+  "platform_usage": [
+    "TikTok / Instagram Reels",
+    "YouTube Shorts",
+    "Promotional / Trailer video"
+  ],
+
+  "text_description": [
+    "A cute baby apple creature exploring a magical forest",
+    "A futuristic robot solving a puzzle in a neon city",
+    "A mystical fairy flying through an enchanted orchard"
+  ],
+
+  "image_references": [
+    "Reference image of a baby apple creature",
+    "Concept art of futuristic robot",
+    "Fairy character concept with glowing wings"
+  ],
+
+  "main_subject": {
+    "type": [
+      "Cute baby apple creature",
+      "Futuristic robot character",
+      "Mystical forest fairy"
+    ],
+    "age_stage": ["baby / young", "adult", "ancient / elder"],
+    "gender": ["male", "female", "neutral / androgynous"],
+    "size_proportion": ["tiny", "medium", "large / epic scale"],
+    "material_texture": ["soft fur", "metallic", "crystal / glassy"]
+  },
+
+  "motion_details": {
+    "actions": [
+      "walking / floating",
+      "interacting with objects",
+      "jumping / flying dynamically"
+    ],
+    "gesture": ["hand reaching", "head tilting", "arms moving expressively"],
+    "emotional_expression": ["joyful", "curious", "mysterious"]
+  },
+
+  "scene_environment": {
+    "location": ["magical forest", "futuristic city", "enchanted orchard"],
+    "foreground_elements": ["soft moss, flowers", "neon lights, holograms", "floating magical particles"],
+    "background_elements": ["dense trees, mist", "skyscrapers, drones", "floating crystals, clouds"],
+    "atmosphere": ["sparkling dust motes", "light streaks / lens flares", "magical glow / soft haze"],
+    "time_era": ["golden hour / sunset", "night with artificial lighting", "morning soft mist"]
+  },
+
+  "camera_motion": {
+    "shot_type": ["close-up", "medium full-body", "wide cinematic"],
+    "camera_angle": ["eye-level", "low-angle hero shot", "high-angle overview"],
+    "lens": ["35mm cinematic", "50mm portrait", "85mm shallow depth"],
+    "movement": ["smooth tracking", "dynamic pan/tilt", "subtle zoom / shake"],
+    "composition_rule": ["rule of thirds", "centered subject", "asymmetrical balanced framing"]
+  },
+
+  "lighting_color": {
+    "light_type": ["soft cinematic key", "spotlight / dramatic", "ambient magical glow"],
+    "light_direction": ["from left / side", "backlit / rim light", "overhead / natural light"],
+    "dominant_colors": ["warm pastels", "neon futuristic tones", "cool forest greens/blues"],
+    "accent_colors": ["soft pink highlights", "holographic accents", "golden sunlight sparkles"],
+    "contrast_saturation": ["high contrast, vivid", "soft contrast, muted", "balanced saturation"]
+  },
+
+  "style_art": {
+    "visual_style": ["hyper-realistic", "semi-realistic cinematic", "stylized magical/fantasy"],
+    "story_inspiration": ["Pixar-like storytelling", "Studio Ghibli aesthetic", "Luxury cinematic editorial"],
+    "rendering_approach": ["photorealistic 3D animation", "digital painting style animation", "3D CGI cinematic render"]
+  },
+
+  "quality_target": {
+    "detail_level": "ultra-detailed",
+    "resolution": ["4K", "8K", "HD cinematic quality"],
+    "frame_rate": ["24fps cinematic", "30fps smooth", "60fps high frame rate"],
+    "finish": "studio-grade cinematic video quality"
+  },
+
+  "constraints": {
+    "avoid": [
+      "blurry frames",
+      "low resolution",
+      "deformed anatomy",
+      "extra limbs",
+      "distorted faces",
+      "bad lighting",
+      "flat colors",
+      "cheap or low-quality look",
+      "noise artifacts"
+    ]
+  }
+}
